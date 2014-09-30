@@ -8,13 +8,13 @@ Defines a TeamCity project - which will be nested directly under the root projec
 
 ### Name
 The Project Name
+
 Required: true
 
 
 ## Sample File
-File Name: 'foo.json'
-Directory: '/projects'
-Contents:
+File: '/projects/foo.json'
+
 `
 {
   name: "Foo"
