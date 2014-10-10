@@ -17,6 +17,6 @@ File: '/projects/foo.json'
 
 `
 {
-  name: "Foo"
+  "name": "Foo"
 }
 `

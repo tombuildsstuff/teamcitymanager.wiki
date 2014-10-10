@@ -33,9 +33,9 @@ File: '/users/testuser.json'
 
 `
 {
-  username: 'testuser',
-  password: 'testpassword',
-  email: 'testuser@me.com',
-  fullName: 'Test User'
+  "username": "testuser",
+  "password": "testpassword",
+  "email": "testuser@me.com",
+  "fullName": "Test User"
 }
 `
