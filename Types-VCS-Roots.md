@@ -7,7 +7,7 @@ TeamCity Manager currently only supports Git VCS roots - using either the Anonym
 
 ## Properties
 
-### Name
+### Name (name)
 The friendly name for this VCS Root
 
 Required: true
@@ -70,7 +70,7 @@ File: '/vcs-roots/simple-data.json'
 
 `
 {
-  "name": "Simple.Data",
+  "name": "Simple.Data GitHub",
   "type": "Git",
   "settings": {
     "authentication": "Anonymous",
