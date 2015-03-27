@@ -51,7 +51,7 @@ Required: false (only if the privateKeyFilePath is defined)
 ### VCS Root Sample using SSH Authentication via a Private Key File
 File: '/vcs-roots/sekret-project.json'
 
-`
+```
 {
   "name": "Sekret Project",
   "type": "Git",
@@ -63,12 +63,12 @@ File: '/vcs-roots/sekret-project.json'
     "repositoryUrl": "git@github.com/sekret/sekretproject.git",
   }
 }
-`
+```
 
 ### VCS Root Sample using Anonymous Authentication
 File: '/vcs-roots/simple-data.json'
 
-`
+```
 {
   "name": "Simple.Data GitHub",
   "type": "Git",
@@ -78,4 +78,4 @@ File: '/vcs-roots/simple-data.json'
     "repositoryUrl": "https://github.com/markrendle/Simple.Data.git",
   }
 }
-`
+```
