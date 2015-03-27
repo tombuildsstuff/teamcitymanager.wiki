@@ -30,15 +30,3 @@ Required: true
 TBD
 
 Required: true
-
-
-<?xml version="1.0" encoding="utf-8" ?>
-<configuration>
-  <appSettings>
-    <add key="ConfigurationDirectory" value="<%= @configDirectory %>" />
-    <add key="TeamCity.Password" value="<%= @teamcityPassword %>" />
-    <add key="TeamCity.ServerUrl" value="<%= @teamcityServer %>" />
-    <add key="TeamCity.UseSsl" value="<%= @teamcityUsesSsl %>" />
-    <add key="TeamCity.Username" value="<%= @teamcityUsername %>" />
-  </appSettings>
-</configuration>
